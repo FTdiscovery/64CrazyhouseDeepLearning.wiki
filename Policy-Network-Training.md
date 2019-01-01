@@ -6,6 +6,8 @@ An Adam Optimizer is used for the training of this network. It is an efficient a
 
 The current training data consists of games on the Lichess Database where both players have an ELO rating of 2000 and higher. So far, games from 2018 January to 2018 October are used for training, and 2018 November is used as a testing benchmark. More games will be downloaded and used in the near future.
 
+The evaluation of the latest networks can be checked on the other pages. For each network, I will display a visualization of the kernels, a few self-play games, as well as a score of its accuracy on a testing dataset.
+
 
 
 
