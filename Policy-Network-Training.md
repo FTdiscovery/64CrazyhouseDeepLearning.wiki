@@ -4,5 +4,12 @@ A Poisson negative log likelihood function is used to train the final softmax la
 
 An Adam Optimizer is used for the training of this network. It is an efficient alternative to the basic stochastic gradient descent algorithm that adapts its learning rate and improves upon the principles of both AdaGrad and RMSPProp. The default learning rate (and the one I use) is set as 1e-3.
 
+The current training data consists of games on the Lichess Database where both players have an ELO rating of 2000 and higher. So far, games from 2018 January to 2018 October are used for training, and 2018 November is used as a testing benchmark. More games will be downloaded and used in the near future.
+
+
+
+
+
+
 
 
