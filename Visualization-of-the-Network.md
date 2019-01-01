@@ -1,1 +1,1 @@
-Visualization!
+As of Jan 1, 2019, 11:33:00 AM (GMT +8), I am training a 10x128 residual policy network. A Poisson negative log likelihood function is used to train the final softmax layer, as this loss function is useful for the classification of 'classes', which, in the context of this project, denotes different moves.
